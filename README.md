@@ -25,3 +25,13 @@ python3 main.py --verify   # writes, then re-reads and checks the gate
 single UTF-8 line of 21 words, inside the 25-word brief and the
 1–200 character gate. No trailing newline is written, so the judged
 text is exactly the line above.
+
+## Verification
+
+Ran twice with `python3 -P -s main.py --verify` into two separate
+private output directories. Both runs printed `verify ok: 21 words,
+109 characters`, and the two `entry.txt` files were byte-identical:
+
+```
+2eeb996a4c603a58131d0680537799409fc8d3e2b6c1eb1413edc8b189b3837f  entry.txt
+```
